@@ -1,0 +1,5 @@
+# Official Velocode package registry.
+# alias = "owner/repo" - `velocode add <alias>` resolves through this list.
+
+[packages]
+velo-ui = "ZFOURTYONE2716/velo-ui"
