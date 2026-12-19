@@ -3,4 +3,5 @@
 # and the alias is the dependency name (`import "pkg:<alias>"`).
 
 [packages]
+http = "ZFOURTYONE2716/velo-http"
 ui = "ZFOURTYONE2716/velo-ui"
