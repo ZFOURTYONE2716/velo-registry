@@ -5,6 +5,7 @@
 [packages]
 compress = "ZFOURTYONE2716/velo-compress"
 crypto = "ZFOURTYONE2716/velo-crypto"
+gui = "ZFOURTYONE2716/velo-gui"
 http = "ZFOURTYONE2716/velo-http"
 image = "ZFOURTYONE2716/velo-image"
 regex-adv = "ZFOURTYONE2716/velo-regex-adv"
