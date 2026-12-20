@@ -4,4 +4,5 @@
 
 [packages]
 http = "ZFOURTYONE2716/velo-http"
+crypto ="ZFOURTYONE2716/velo-crypto"
 ui = "ZFOURTYONE2716/velo-ui"
