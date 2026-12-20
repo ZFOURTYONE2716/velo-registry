@@ -6,9 +6,5 @@
 compress = "ZFOURTYONE2716/velo-compress"
 crypto = "ZFOURTYONE2716/velo-crypto"
 http = "ZFOURTYONE2716/velo-http"
-<<<<<<< HEAD
-crypto ="ZFOURTYONE2716/velo-crypto"
-=======
 regex-adv = "ZFOURTYONE2716/velo-regex-adv"
->>>>>>> ca4c752 (registry: add compress, crypto and regex-adv)
 ui = "ZFOURTYONE2716/velo-ui"
