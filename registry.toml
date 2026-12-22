@@ -3,6 +3,7 @@
 # and the alias is the dependency name (`import "pkg:<alias>"`).
 
 [packages]
+archive = "ZFOURTYONE2716/velo-archive"
 compress = "ZFOURTYONE2716/velo-compress"
 crypto = "ZFOURTYONE2716/velo-crypto"
 gui = "ZFOURTYONE2716/velo-gui"
