@@ -5,6 +5,7 @@
 [packages]
 archive = "ZFOURTYONE2716/velo-archive"
 compress = "ZFOURTYONE2716/velo-compress"
+csv = "ZFOURTYONE2716/velo-csv"
 crypto = "ZFOURTYONE2716/velo-crypto"
 gui = "ZFOURTYONE2716/velo-gui"
 http = "ZFOURTYONE2716/velo-http"
