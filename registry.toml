@@ -1,5 +1,5 @@
-# Official Velocode package registry.
-# alias = "owner/repo" - `velocode add <alias>` resolves through this list,
+# Official Velocodex package registry.
+# alias = "owner/repo" - `velocodex add <alias>` resolves through this list,
 # and the alias is the dependency name (`import "pkg:<alias>"`).
 
 [packages]
